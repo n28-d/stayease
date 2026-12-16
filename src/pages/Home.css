@@ -1,0 +1,506 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f8f8fc;
+    color: #202033;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #ffc44d;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-btn,
+.signup-btn {
+    padding: 9px 17px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.login-btn {
+    color: white;
+    border: 1px solid white;
+}
+
+.signup-btn {
+    color: #171735;
+    background-color: #ffc44d;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 620px;
+    margin-top: 0;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 12, 35, 0.78),
+        rgba(10, 12, 35, 0.25)
+    );
+}
+
+.hero > .container {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.hero-content {
+    position: absolute;
+    top: 20%;
+    left: 7%;
+    width: 48%;
+    color: white;
+    z-index: 2;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    font-size: 12px;
+}
+
+.hero-label svg {
+    color: #ffc44d;
+}
+
+.hero-content h1 {
+    margin: 18px 0 12px;
+    font-size: 46px;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    max-width: 430px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Booking */
+.booking-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    position: absolute;
+    left: 50%;
+    bottom: 35px;
+    transform: translateX(-50%);
+    width: 86%;
+    padding: 13px 15px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    z-index: 3;
+}
+
+.booking-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.booking-field > svg {
+    color: #6725a8;
+    font-size: 19px;
+}
+
+.booking-field h4 {
+    margin: 0 0 5px;
+    font-size: 12px;
+}
+
+.booking-field input,
+.booking-field select {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    color: #666;
+    background: transparent;
+    font-size: 12px;
+}
+
+.search-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background-color: #6725a8;
+    color: white;
+    text-decoration: none;
+}
+
+/* Benefits */
+.benefits {
+    width: 86%;
+    margin: 0 auto;
+    padding: 30px 0;
+    display: block;
+}
+
+.benefits .container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.benefit-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #eee5fa;
+    color: #6725a8;
+    font-size: 17px;
+}
+
+.benefit h4 {
+    margin: 0 0 5px;
+    font-size: 13px;
+}
+
+.benefit p {
+    margin: 0;
+    color: #777;
+    font-size: 11px;
+}
+
+/* Destinations */
+.destinations {
+    width: 86%;
+    margin: 10px auto 35px;
+}
+
+.destinations .container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.section-head h2 {
+    margin: 0 0 6px;
+    font-size: 23px;
+}
+
+.section-head p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+}
+
+.view-all {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #6725a8;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.destination-g {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.destination {
+    position: relative;
+    width: calc(25% - 14px);
+    height: 150px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.destination img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.destination:hover img {
+    transform: scale(1.08);
+}
+
+.destination-name {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 12px 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Tablet */
+@media only screen and (max-width: 900px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .booking-box {
+        width: 92%;
+        gap: 8px;
+    }
+
+    .benefits,
+    .destinations {
+        width: 92%;
+    }
+
+    .benefits .container {
+        flex-wrap: wrap;
+    }
+
+    .benefit {
+        width: 45%;
+    }
+
+    .destination-g {
+        flex-wrap: wrap;
+    }
+
+    .destination {
+        width: calc(50% - 9px);
+    }
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 13px;
+        padding: 13px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .login-btn,
+    .signup-btn {
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+    .hero {
+        height: 520px;
+    }
+
+    .hero > .container {
+        width: 100%;
+    }
+
+    .hero-content {
+        top: 15%;
+        left: 6%;
+        width: 88%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .booking-box {
+        bottom: -115px;
+        flex-wrap: wrap;
+        width: 90%;
+        padding: 13px;
+    }
+
+    .booking-field {
+        width: calc(50% - 10px);
+        flex: none;
+        padding: 7px 0;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .benefits {
+        width: 90%;
+        margin-top: 145px;
+        padding: 0;
+    }
+
+    .benefits .container {
+        flex-wrap: wrap;
+        gap: 18px 10px;
+    }
+
+    .benefit {
+        width: calc(50% - 5px);
+        align-items: flex-start;
+    }
+
+    .benefit-icon {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+        font-size: 14px;
+    }
+
+    .benefit h4 {
+        font-size: 11px;
+    }
+
+    .benefit p {
+        font-size: 10px;
+    }
+
+    .destinations {
+        width: 90%;
+        margin-top: 25px;
+    }
+
+    .section-head h2 {
+        font-size: 19px;
+    }
+
+    .section-head p {
+        font-size: 11px;
+    }
+
+    .destination-g {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .destination {
+        width: calc(50% - 5px);
+        height: 120px;
+    }
+}
+
+/* Small Mobile */
+@media only screen and (max-width: 380px) {
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .booking-field h4 {
+        font-size: 11px;
+    }
+
+    .benefits,
+    .destinations {
+        width: 94%;
+    }
+
+    .section-head {
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

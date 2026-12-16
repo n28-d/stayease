@@ -1,0 +1,224 @@
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    background-color: rgb(23, 23, 53);
+    padding: 0 55px;
+    position: sticky;
+    width: 100%;
+    z-index: 999;
+    top: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.ham {
+    display: none;
+}
+
+.nav-in {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 210px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.logo a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+}
+
+.nav a::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -6px;
+    left: 0;
+    background-color: rgb(253, 199, 125);
+    transition: 0.3s ease;
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+.nav a:hover::before {
+    transform: scaleX(1);
+}
+
+.headbtn a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    white-space: nowrap;
+    border-radius: 999px;
+    padding: 10px 22px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.headbtn {
+    display: flex;
+    gap: 10px;
+}
+
+.headbtninner {
+    border: 1px solid rgb(253, 199, 125);
+    border-radius: 40px;
+    color: white;
+}
+
+.headbtninner:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.headbtninner2 {
+    border: 1px solid rgb(253, 199, 125);
+    border-radius: 40px;
+    background-color: rgb(253, 199, 125);
+    color: black;
+}
+
+.headbtninner2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.icon {
+    color: rgb(253, 199, 125);
+    font-size: 50px;
+}
+
+.f4 {
+    color: white;
+}
+
+/* 1280px */
+
+@media only screen and (max-width: 1280px) {
+    header {
+        padding: 12px 35px;
+    }
+
+    .nav-in {
+        gap: 50px;
+    }
+
+    .nav {
+        gap: 32px;
+    }
+}
+
+/* 1024px */
+
+@media only screen and (max-width: 1024px) {
+    header {
+        padding: 12px 35px;
+        width: 100%;
+    }
+
+    .header {
+        gap: 20px;
+        width: 100%;
+    }
+
+    .nav-in {
+        gap: 20px;
+    }
+
+    .nav {
+        gap: 18px;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+
+    .headbtn a {
+        padding: 9px 14px;
+    }
+}
+
+/* 768px */
+
+@media only screen and (max-width: 768px) {
+
+    header {
+        padding: 12px 25px;
+        width:100%;
+    }
+
+      .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .header {
+        position: relative;
+        justify-content: space-between;
+        width:100%;
+    }
+
+    .ham {
+        display: block;
+        color: rgb(253, 199, 125);
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .nav-out {
+        display: none;
+    }
+
+    .icon {
+        font-size: 36px;
+    }
+}
+
+/* 639px */
+
+@media only screen and (max-width: 639px) {
+
+    header {
+        padding: 12px 16px;
+    }
+
+    .nav-in {
+        width: 100%;
+        padding: 22px 18px;
+        max-width: 100%;
+    }
+
+    .icon {
+        font-size: 36px;
+    }
+
+}
