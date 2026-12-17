@@ -6,6 +6,7 @@ import Hotels from "./pages/Hotels";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Footer from "./components/Footer";
+import Hoteldetail from "./pages/Hoteldetail";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path='/About' element={<About/>} />
         <Route path='/Contact' element={<Contact/>} />
       </Routes>
+      <Hoteldetail />
       <Footer />
     </>
   );
