@@ -1,16 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
 .login-page{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+      width: 100%;
+    min-height: 100vh;
     background-image: url('../assets/login.jpg');
     background-size: cover;
+}
+
+.login-box > img{
+      width: 100px;
+    display: block;
+    margin: 0 auto 25px;
 }
 
 .mail{
     display: flex;
     align-items: center;
     position: relative;
+    border-radius: 12px;
 }
 
-input{
+input[type="text"],input[type="password"]{
     padding:10px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    width:100%;
+    border:none;
 }
 
 .m-logo{
@@ -22,6 +48,7 @@ input{
     display: flex;
     align-items: center;
     position: relative;
+    border-radius: 12px;
 }
 
 .login-box{
@@ -29,4 +56,31 @@ input{
     align-items:center ;
     justify-content: center;
     flex-direction: column;
+    gap:10px;
+    background-color:rgba(20, 43, 69, 0.90);
+     border: 1px solid #D4AF37;
+    padding:20px 20px;
+     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+     border-radius: 8px;
+     box-sizing: border-box;
+     width:360px;
+}
+
+.logbt{
+    background-color:  #D4AF37;
+    color:white;
+    padding:12px 95px;
+    border-radius: 12px;
+    font-size: 16px;
+    box-sizing: border-box;
+    width:100%;
+}
+
+.remember{
+    color:white;
+}
+
+.rf{
+    display:flex;
+    gap:20px;
 }
