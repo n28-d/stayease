@@ -1,0 +1,32 @@
+.login-page{
+    background-image: url('../assets/login.jpg');
+    background-size: cover;
+}
+
+.mail{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+input{
+    padding:10px 30px;
+}
+
+.m-logo{
+    position:absolute;
+    left:10px;
+}
+
+.pass{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.login-box{
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    flex-direction: column;
+}
