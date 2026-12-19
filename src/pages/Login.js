@@ -11,13 +11,16 @@ function Login() {
                 <div className="login-page">
                     <div className="login-box">
                         <img src={logo} alt="logo"></img>
+                        <h1 style={{color:"#FFFFFF"}}>Stay<span style={{color:"#FFC83D"}}>Ease</span></h1>
+                        <div className="bin">
                         <div className="mail"><IoMailOutline className="m-logo" /><input type="text" placeholder="Email"></input></div>
                         <div className="pass"><CiLock className="m-logo" /><input type="password" placeholder="Enter password" /></div>
                         <div className="rf">
-                           <div><label className="remember"> <input type="checkbox" /><span>Remember me</span></label></div>
-                            <div><Link>Forget password?</Link></div>
+                           <label className="remember"> <input type="checkbox" /><span>Remember me</span></label>
+                            <Link className="forget">Forget password?</Link>
                         </div>
                         <button className="logbt">Login</button>
+                    </div>
                     </div>
                 </div>
             </section>

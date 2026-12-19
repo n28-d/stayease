@@ -1,7 +1,7 @@
 
 import { Link } from "react-router-dom";
 import "./Header.css"
-import { FaBed } from "react-icons/fa";
+import logo from "../assets/logo.png"
 import { GiHamburgerMenu } from "react-icons/gi";
 
 function Header() {
@@ -11,7 +11,7 @@ function Header() {
                 <div className="container">
                     <div className="header">
                         <div className="logo">
-                            <Link><h1 style={{ display: "flex", alignItems: "center", gap: "4px" }}><FaBed className="icon" />StayEase</h1></Link>
+                            <Link><h1 style={{ display: "flex", alignItems: "center", gap: "4px" }}><img className="icon" src={logo} alt="logo"></img>Stay<span style={{color:"#FFC83D"}}>Ease</span></h1></Link>
                         </div>
 
                         <div className="ham">
