@@ -28,8 +28,8 @@ function Header() {
                                 </div>
 
                                 <div className="headbtn">
-                                    <Link className="headbtninner" to={"/"}>Login</Link>
-                                    <Link className="headbtninner2" to={"/"}>Sign Up</Link>
+                                    <Link to={"/Login"} className="headbtninner">Login</Link>
+                                    <Link to={"/Register"} className="headbtninner2" >Sign Up</Link>
                                 </div>
                             </div>
                         </div>

@@ -5,13 +5,18 @@
     box-sizing: border-box;
 }
 
+h1{
+    margin: 0;
+    font-size: 20px;
+}
+
 header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 6px;
     background-color: rgb(23, 23, 53);
-    padding: 0 55px;
+    padding: 30px 55px;
     position: sticky;
     width: 100%;
     z-index: 999;
@@ -113,7 +118,7 @@ header {
 
 .icon {
     color: rgb(253, 199, 125);
-    width: 150px;
+    width: 50px;
 }
 
 .f4 {

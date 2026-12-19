@@ -10,7 +10,7 @@ function Login() {
             <section>
                 <div className="login-page">
                     <div className="login-box">
-                        <img src={logo} alt="logo"></img>
+                        <img className="logo" src={logo} alt="logo"></img>
                         <h1 style={{color:"#FFFFFF"}}>Stay<span style={{color:"#FFC83D"}}>Ease</span></h1>
                         <div className="bin">
                         <div className="mail"><IoMailOutline className="m-logo" /><input type="text" placeholder="Email"></input></div>
@@ -19,7 +19,7 @@ function Login() {
                            <label className="remember"> <input type="checkbox" /><span>Remember me</span></label>
                             <Link className="forget">Forget password?</Link>
                         </div>
-                        <button className="logbt">Login</button>
+                        <button className="logbt"><Link style={{textDecoration:"none",color:"black"}} to={"/Home"}>Login</Link></button>
                     </div>
                     </div>
                 </div>
